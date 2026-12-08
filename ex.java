@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class Commission {
+public class ex {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
